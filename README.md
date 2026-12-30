@@ -9,6 +9,10 @@
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 ![Live Demo](https://img.shields.io/badge/Demo-Live-blue?style=flat-square)
 
+## Credits
+
+This project is based on [Human Atlas](https://github.com/ashemag/human-atlas) by Ashe Magalhaes, released under the MIT License. My changes are a fuller female view, organ cross-sections and a new phone layout.
+
 ## Executive Summary
 
 **Human Atlas** leverages cutting-edge 3D rendering and web technologies to create a high-performance, accessible, and scientifically validated visualization platform for human anatomical models. It delivers real-time exploration of thousands of interconnected 3D anatomical meshes at 60 FPS, with sub-100 ms search precision, designed to serve medical professionals, educators, and researchers.
